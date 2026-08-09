@@ -8,7 +8,7 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "django (>=6.0.6,<7.0.0)",
+    "django (>=6.0.7,<7.0.0)",
     "djangorestframework (>=3.17.1,<4.0.0)",
     "djangorestframework-stubs[compatible-mypy] (>=3.17.0,<4.0.0)",
     "markdown (>=3.10.2,<4.0.0)",
